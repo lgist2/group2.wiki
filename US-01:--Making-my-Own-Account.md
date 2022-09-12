@@ -1,3 +1,0 @@
-I love being able to create posts and share my creativity with others, however, I wish there was a way for me to be able to have an account where all my posts show up under my profile. That way if I want to view an old post of mine, they're all in one place. Then I can send a link to my profile to my friends and they can click on it and view my posts! Maybe the profiles could even be customizable so that I can have my own profile picture and unique bio.
-
-However, I would be concerned about my safety if I had an account so I think that having a secure username and password that strangers can't access would help me feel more safe. 
