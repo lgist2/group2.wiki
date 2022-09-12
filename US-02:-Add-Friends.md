@@ -1,0 +1,1 @@
+This feature will allow the user to add friends and be able to view a list of friends and friend requests from other users
