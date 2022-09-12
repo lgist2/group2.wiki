@@ -1,1 +1,0 @@
-This feature will allow the user to send friend requests to other users.
