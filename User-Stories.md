@@ -22,6 +22,7 @@ Concerns:
    - We need a way to not allow users to constantly spam another user with follows/unfollows, maybe use a limit of follows/unfollows to the same user within a certain amount of time
  - Security
    - We will need to apply the ability to only view a user's posts while they are friends, if they unfollow or are not followed, they need to be restricted from viewing that specific user's posts and only be able to view their profile
+
 Approach: Our approach will be to link each user with their friends in the database once a user follows another user. Each user will have a database table called "'userID'_friends" where each userID is the specific user who's friends are being stored.
 
 Additions: The user will also now have the ability to direct message a friend.
