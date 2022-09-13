@@ -1,4 +1,4 @@
-## US-01: Create My Own Account
+## 01: Create My Own Account
 Edited by: Cassie
 
 **Issue:** Users have given feedback saying that they would like to be able to create a unique account for our site.
@@ -13,7 +13,7 @@ Approach: Our approach will be to set up a feature that allows users to make an 
 
 Additions: We will also add options that allow the user to customize their profile, such as setting their profile picture and creating a bio.
 
-## US-02: Add and Remove Friends
+## 02: Add and Remove Friends
 Edited by: 
 
 **Issue:**
@@ -24,7 +24,7 @@ Approach:
 
 Additions:
 
-## US-03:
+## 03:
 Edited by: 
 
 **Issue:**
@@ -35,7 +35,7 @@ Approach:
 
 Additions:
 
-## US-04:
+## 04:
 Edited by: 
 
 **Issue:**
