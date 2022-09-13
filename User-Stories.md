@@ -1,5 +1,5 @@
 ## 01: Create My Own Account
-Edited by: Cassie
+Edited by: Cassie Javorsky
 
 **Issue:** Users have given feedback saying that they would like to be able to create a unique account for our site.
 
