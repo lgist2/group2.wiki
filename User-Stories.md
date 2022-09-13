@@ -11,7 +11,7 @@ Approach: Our approach will be to set up a feature that allows users to make an 
 
 Additions: We will also add options that allow the user to customize their profile, such as setting their profile picture and creating a bio.
 
-## US-02: Add and Remove Friends - Levi
+## US-02: Add and Remove Friends
 **Issue:** It has been brought to our attention that being able to follow and unfollow friends would be a nice feature.
 
 Concerns:
