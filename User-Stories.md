@@ -29,7 +29,7 @@ Additions: The user will also now have the ability to direct message a friend.
 
 **this approach is subject to change
 
-## 03: Post items on your account
+## 03: Post items on your account - Ethan
 **Issue:** Users have given feedback that they would like to be able to share posts with their friends.
 
 Concerns:
