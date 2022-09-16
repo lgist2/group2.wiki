@@ -40,10 +40,8 @@ Approach: Users will find a button to 'Create Post'. This will present the user 
 Additions: We will later like to add options for different types of posts besides text posts.
 
 ## 04:
-**Issue:**
+**Issue:** Users have asked for the ability to view friends post
 
-Concerns:
+Concerns: how will we make it to where we can only view friends post but not every post? 
 
-Approach:
 
-Additions:
