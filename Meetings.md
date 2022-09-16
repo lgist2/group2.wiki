@@ -1,7 +1,8 @@
 ## Meeting 08/31/2022:
-Time met:
+Time met: 4:30pm - 5:00pm
 
 Discussion:
+Discussed implementation of the SRS and basics of how we were going to tackle the project.
 
 ## Meeting 09/16/2022:
 Time met: 11:00am - 12:30pm
