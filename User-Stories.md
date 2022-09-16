@@ -29,7 +29,7 @@ Additions: The user will also now have the ability to direct message a friend.
 
 **this approach is subject to change
 
-## 03:
+## 03: Post items on your account
 **Issue:**
 
 Concerns:
