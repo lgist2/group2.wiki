@@ -30,13 +30,14 @@ Additions: The user will also now have the ability to direct message a friend.
 **this approach is subject to change
 
 ## 03: Post items on your account
-**Issue:**
+**Issue:** Users have given feedback that they would like to be able to share posts with their friends.
 
 Concerns:
+* Database Storage: We will need to store posts in the database
 
-Approach:
+Approach: Users will find a button to 'Create Post'. This will present the user with a textbox that they can fill out before clicking 'Post'. These posts will be saved in the database along with a timestamp and the ID of the posting user. The post will then appear on the user's friends' timelines.
 
-Additions:
+Additions: We will later like to add options for different types of posts besides text posts.
 
 ## 04:
 **Issue:**
