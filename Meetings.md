@@ -15,4 +15,8 @@ Time met:
 
 Discussion:
 
+## Meeting 09/23/2022:
+Time met: 11:15 - 11:30
 
+Discussion:
+Went over what else we need to accomplish to finish sprint 2.
