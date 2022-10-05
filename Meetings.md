@@ -10,13 +10,14 @@ Time met: 11:00am - 12:30pm
 Discussion:
 Reviewed final SRS sprint 1 draft, reviewed some issues such as writing User Stories, performed individual pull requests to get familiar with the feature. Decided on project name based off of some ideas our team leader had. 
 
-## Meeting 09/23/2022:
-Time met:
-
-Discussion:
 
 ## Meeting 09/23/2022:
 Time met: 11:15 - 11:30
 
 Discussion:
 Went over what else we need to accomplish to finish sprint 2.
+
+## Meeting 09/30/2022:
+Time met: 11:00am - 12:00pm
+
+Discussion: Discussed what else was needed to finish sprint 2 and assigned issues to people.
