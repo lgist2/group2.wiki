@@ -39,9 +39,14 @@ Approach: Users will find a button to 'Create Post'. This will present the user 
 
 Additions: We will later like to add options for different types of posts besides text posts.
 
-## 04:
+## 04: View Friends Posts -Landon
 **Issue:** Users have asked for the ability to view friends post
 
-Concerns: how will we make it to where we can only view friends post but not every post? 
+Concerns:
+- how will we make it to where we can only view friends post but not every post? 
+- How to make the posts available chronologically from most recent post downwards?
 
+Approach: Users will have a posts tab that they can click. This tab will open a feed structure to display posts by friends most recent posts first. The user can then interact with the post itself.
+
+Additions: Different post interactions like liking, commenting, and sharing a post to your timeline needs to be added needs to be added. 
 
