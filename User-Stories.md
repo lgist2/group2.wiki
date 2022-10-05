@@ -43,7 +43,7 @@ Additions: We will later like to add options for different types of posts beside
 **Issue:** Users have asked for the ability to view friends post
 
 Concerns:
-- how will we make it to where we can only view friends post but not every post? 
+- How will we make it to where we can only view friends post but not every post? 
 - How to make the posts available chronologically from most recent post downwards?
 
 Approach: Users will have a posts tab that they can click. This tab will open a feed structure to display posts by friends most recent posts first. The user can then interact with the post itself.
