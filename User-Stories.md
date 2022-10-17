@@ -11,6 +11,16 @@ Approach: Our approach will be to set up a feature that allows users to make an 
 
 Additions: We will also add options that allow the user to customize their profile, such as setting their profile picture and creating a bio.
 
+Progress:
+- Set up an account registration page
+- Implemented user accounts that can be signed into with a valid username and password
+- Set up user profile that displays the username and posts made by user
+- Implemented a feature which allows users to edit their account information
+- Added user feature where user can change profile picture
+
+**What else can we do with this feature?**
+Set up the user profile to accurately display a user's follower count, following count, and number of posts made
+
 ## 02: Add and Remove Friends - Levi
 **Issue:** It has been brought to our attention that being able to follow and unfollow friends would be a nice feature.
 
