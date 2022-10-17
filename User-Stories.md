@@ -1,4 +1,4 @@
-## 01: Create My Own Account - Cassie
+## 01: Create A Unique Account - Cassie
 **Issue:** Users have given feedback saying that they would like to be able to create a unique account for our site.
 
 Concerns:
