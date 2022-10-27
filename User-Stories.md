@@ -32,12 +32,13 @@ Additions: We will later like to add options for different types of posts beside
 (This addition will be prioritized over US3 & US4)
 
 Progress & Testing:
-- 
--
--
+- Set up function which allows user to make a post by going to make a post page, giving the post a title, and typing in the text they want to post :heavy_check_mark:
+- Implemented the ability for users to add hashtags and images to their post :heavy_check_mark:
+- Record and display the date of when the post was made :heavy_check_mark:
+- Display posts made by a user under their profile :heavy_check_mark:
 
 ## 03: Add and Remove Friends - Levi
-**Issue:** It has been brought to our attention that being able to follow and unfollow friends would be a nice feature.
+**Issue:** It has been brought to our attention that being able to send and accept friend requests would be a nice feature.
 
 Concerns:
 
@@ -54,9 +55,10 @@ Additions: The user will also now have the ability to direct message a friend.
 (This addition will take last priority)
 
 Progress & Testing:
-- 
--
--
+- Implemented a search function which allows user to search for other users :heavy_check_mark:
+- If users exist and are found through the search function, user can now click to view their profile :heavy_check_mark:
+- To protect privacy, implemented a feature where user posts are not visible unless you are friends with that user :heavy_check_mark:
+- Created a function which allows user to send friend requests to other users :heavy_check_mark:
 
 **this approach is subject to change
 
