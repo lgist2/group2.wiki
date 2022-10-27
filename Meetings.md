@@ -26,3 +26,8 @@ Discussion: Discussed what else was needed to finish sprint 2 and assigned issue
 Time met: 10:00am - 10:30
 
 Discussion: Went over the UML diagram for sprint 2 and discussed what else needed to be completed for sprint 2
+
+## Meeting 10/27/2022:
+Time met: 3:30pm - 4:30
+
+Discussion: Discussed final changes for Sprint 3
