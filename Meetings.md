@@ -27,7 +27,17 @@ Time met: 10:00am - 10:30
 
 Discussion: Went over the UML diagram for sprint 2 and discussed what else needed to be completed for sprint 2
 
+## Meeting 10/20/2022:
+Time met: 12:30pm - 1:00pm
+
+Discussion: Discussed who was doing what for sprint 3 and what has already been done
+
 ## Meeting 10/27/2022:
 Time met: 3:30pm - 4:30
 
 Discussion: Discussed final changes for Sprint 3
+
+## Meeting 11/4/2022:
+Time met: 12:30pm - 1:30pm
+
+Discussion: Discussed testing for sprint 3
