@@ -35,17 +35,17 @@
 
 ## Feature 3: Friend Requests
 
-**Test Case 1:**     
+**Test Case 1: Check that Sender is Modeled Correctly**     
     > Input: sender = User Tenshi<br />
     > Expected output: sender username = 'Tenshi' <br /> 
     > Actual output: <br />
 
-**Test Case 2:**    
+**Test Case 2: Check that Receiver is Modeled Correctly**    
     > Input: receiver = User mrflam<br />
     > Expected output: receiver username = 'mrflam' <br /> 
     > Actual output: <br />
 
-**Test Case 3:**   
+**Test Case 3: Check that Active Request is working Correctly**   
     > Input: True <br />
     > Expected output: is_active = true <br />
     > Actual output: <br />
