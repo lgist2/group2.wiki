@@ -50,7 +50,7 @@
     > Expected output: is_active = true <br />
     > Actual output: <br />
 
-**Test Case 4:**   
+**Test Case 4: Check that Date is Modeled Correctly**   
     > Input: timestamp = '10/25/22' <br />
     > Expected output: timestamp = 10/25/22 <br />
     > Actual output: <br />
