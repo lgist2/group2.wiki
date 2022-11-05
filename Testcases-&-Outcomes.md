@@ -52,14 +52,14 @@
 
 ## Feature 4: Commenting on Posts on the Homepage
 
-**Test Case 1:**   
-    > Input: <br />
-    > Expected output: <br /> 
+**Test Case 1: check if body text of comment is working**   
+    > Input: body = 'Very cool post!' <br />
+    > Expected output: body should be equal to 'Very cool post!' <br /> 
     > Actual output: <br />
 
-**Test Case 2:**    
-    > Input: <br />
-    > Expected output: <br /> 
+**Test Case 2: check if datetime field is working**    
+    > Input: created_on = 10/25/22 <br />
+    > Expected output: created_on date should be 10/25/22 <br /> 
     > Actual output: <br />
 
 **Test Case 3:**   
