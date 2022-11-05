@@ -36,18 +36,23 @@
 ## Feature 3: Friend Requests
 
 **Test Case 1:**     
-    > Input: <br />
-    > Expected output: <br /> 
+    > Input: sender = User Tenshi<br />
+    > Expected output: sender username = 'Tenshi' <br /> 
     > Actual output: <br />
 
 **Test Case 2:**    
-    > Input: <br />
-    > Expected output: <br /> 
+    > Input: receiver = User mrflam<br />
+    > Expected output: receiver username = 'mrflam' <br /> 
     > Actual output: <br />
 
 **Test Case 3:**   
-    > Input: <br />
-    > Expected output: <br />
+    > Input: True <br />
+    > Expected output: is_active = true <br />
+    > Actual output: <br />
+
+**Test Case 4:**   
+    > Input: timestamp = '10/25/22' <br />
+    > Expected output: timestamp = 10/25/22 <br />
     > Actual output: <br />
 
 ## Feature 4: Commenting on Posts on the Homepage
