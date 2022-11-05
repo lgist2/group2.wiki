@@ -12,4 +12,5 @@ Put sequence diagrams and UML class diagrams here
 [User Story 3 Sequence Diagram.pdf](https://github.com/lgist2/group2/blob/main/diagrams/US3%20Sequence%20Diagram.pdf)  
 ![image](https://user-images.githubusercontent.com/103222834/200102325-e4f40949-5e98-426e-b701-747a9c78a648.png)
 
-[User Story 4 Sequence Diagram.pdf](https://github.com/lgist2/group2/blob/Cassie-Branch/US%204%20Sequence%20diagram.pdf)  
+[User Story 4 Sequence Diagram.pdf](https://github.com/lgist2/group2/blob/main/diagrams/US4%20Sequence%20Diagram.pdf)  
+![image](https://user-images.githubusercontent.com/103222834/200103366-f5f34cc3-7088-4d13-8a0d-09d40ca56188.png)
