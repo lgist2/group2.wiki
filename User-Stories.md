@@ -59,10 +59,9 @@ Progress & Testing:
 - If users exist and are found through the search function, user can now click to view their profile :heavy_check_mark:
 - To protect privacy, implemented a feature where user posts are not visible unless you are friends with that user :heavy_check_mark:
 - Created a function which allows user to send friend requests to other users :heavy_check_mark:
+- Created a function which allows user to accept or decline friend requests from other users :heavy_check_mark:
 
-**this approach is subject to change
-
-## 04: View Friends Posts -Landon
+## 04: View and Comment on Friends Posts -Landon
 **Issue:** Users have asked for the ability to view friends' posts
 
 Concerns:
@@ -76,7 +75,7 @@ Additions: Different post interactions like liking, commenting, and sharing a po
 (This addition will take priority over the addition in US3)
 
 Progress & Testing:
-- 
--
--
+- Implemented a feature to display posts on the homepage, can only be viewed if you follow the user who made the post :heavy_check_mark:
+- Implemented a feature which allows user to comment on or like their friend's post, can be viewed by clicking 'More details' under the post :heavy_check_mark:
+- Implemented a feature which allows users to repost posts made by their friends :heavy_check_mark:
 
