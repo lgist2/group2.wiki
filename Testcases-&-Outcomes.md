@@ -33,7 +33,7 @@
     > Expected output: title should be equal to 'Cool post title'<br />
     > Actual output: <br />
 
-## Feature 3: Sending and Accepting Friend Requests
+## Feature 3: Friend Requests
 
 **Test Case 1:**     
     > Input: <br />
@@ -50,7 +50,7 @@
     > Expected output: <br />
     > Actual output: <br />
 
-## Feature 4: Viewing Friends' Posts on the Homepage
+## Feature 4: Commenting on Posts on the Homepage
 
 **Test Case 1:**   
     > Input: <br />
