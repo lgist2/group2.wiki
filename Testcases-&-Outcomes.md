@@ -28,7 +28,7 @@
     > Expected output: the length is within 50<br /> 
     > Actual output: <br />
 
-**Test Case 3: **  
+**Test Case 3: Checking if Title is Working**  
     > Input: title = 'Cool post title' <br />
     > Expected output: title should be equal to 'Cool post title'<br />
     > Actual output: <br />
