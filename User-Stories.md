@@ -1,6 +1,6 @@
 _User stories are ordered in order of priority_
 ## 01: Create A Unique Account - Cassie
-**Issue:** Users have given feedback saying that they would like to be able to create a unique account for our site.
+**Issue:** As a private person, I would like the ability to create my own unique account where I can post whatever I want without it being seen by a lot of people. I'm also creative and would like some options to customize my profile for fun.
 
 Concerns:
  - Database Storage
@@ -78,4 +78,34 @@ Progress & Testing:
 - Implemented a feature to display posts on the homepage, can only be viewed if you follow the user who made the post :heavy_check_mark:
 - Implemented a feature which allows user to comment on or like their friend's post, can be viewed by clicking 'More details' under the post :heavy_check_mark:
 - Implemented a feature which allows users to repost posts made by their friends :heavy_check_mark:
+
+## 05: Search for a Post - Cassie
+**Issue:** As a person who likes to show my friends the funny posts I see, I want the ability to search for posts so that it doesn't take me so long to find them later.
+
+Concerns:
+- How will we prevent the search from pulling up user account results? 
+- Is it possible for the program to recognize different aspects of a post?
+
+Approach: We will compare the user input from the search bar to the contents of every post available to the user who is making the search.
+
+Progress & Testing:
+- Tried to implement our approach and use the original search bar to find results :x:
+
+New Approach: We will create a separate search bar from the one which is used to search for users.
+
+- Implemented a separate search bar which recognizes post names and pulls up posts with names that match the query :heavy_check_mark:
+- Extended the capabilities of the search bar so it will now pull up posts by hashtags, name, and written post contents :heavy_check_mark:
+
+## 04: Liking a Post Without Refreshing the Page - Cassie
+**Issue:** As a person with little patience, I find it a bit annoying that every time you like a post, the site takes you to the top of the page. I would like for this to be adjusted so that I don't have to scroll back down to where I was every time after liking a post.
+
+Concerns:
+- Is this request within the capabilities of Django?
+- How much time do we have to implement this feature? Will there be enough time?
+
+Approach: Look into additional techniques and web technologies which could be used to implement this feature.
+
+Progress & Testing:
+- Identified AJAX as a resource we can use to implement this feature :heavy_check_mark:
+- Researched how to apply AJAX to our website :heavy_check_mark:
 
