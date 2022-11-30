@@ -41,3 +41,8 @@ Discussion: Discussed final changes for Sprint 3
 Time met: 12:30pm - 1:30pm
 
 Discussion: Discussed testing for sprint 3
+
+## Meeting 11/29/2022:
+Time met: 7:00pm-9:00pm
+
+Discussion: Discussed final changes to project and report
