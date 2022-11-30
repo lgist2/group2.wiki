@@ -1,1 +1,2 @@
-![sonarcloudss1](https://user-images.githubusercontent.com/71097489/204859396-695a3ec1-e9b6-4be0-93fe-84317294b1ba.png)
+
+[sonarcloudss1.pdf](https://github.com/lgist2/group2/files/10125440/sonarcloudss1.pdf)
